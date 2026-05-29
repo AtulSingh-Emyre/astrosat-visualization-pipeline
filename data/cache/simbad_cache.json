@@ -1,0 +1,266 @@
+{
+    "crabnebula": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "crab nebula": {
+        "simbad_official_name": "M   1",
+        "simbad_ra": 83.6324,
+        "simbad_dec": 22.0174,
+        "lookup_status": "SUCCESS"
+    },
+    "crabnebcal": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "m31": {
+        "simbad_official_name": "M  31",
+        "simbad_ra": 10.684708333333333,
+        "simbad_dec": 41.268750000000004,
+        "lookup_status": "SUCCESS"
+    },
+    "andromedagalaxy": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "m31deepfield": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "cygx1": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "cygnu x1": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "velapular": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "velapular02": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "velapr": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "caa": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "caiopeiaa": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "caaupernova": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "herx1": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "herculex1": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "gx3394": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "gx3394lowtate": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "gx 33904": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "433": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "433monitor": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "cox1": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "corpiux1": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "cox1bright": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "m42orion": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "orionnebula": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "m42trapezium": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "gratar": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "agittariua": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "gra": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "ginga": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "3c273": {
+        "simbad_official_name": "3C 273",
+        "simbad_ra": 187.27791594049,
+        "simbad_dec": 2.05238823055,
+        "lookup_status": "SUCCESS"
+    },
+    "3c273quaar": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "prb150958": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "pr150958": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "b1509pular": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "n1987aremnant": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "lmcn1987a": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "n1987a": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "etacarinae": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "etacar": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "etacarhomunculu": {
+        "simbad_official_name": "NOT_FOUND",
+        "simbad_ra": NaN,
+        "simbad_dec": NaN,
+        "lookup_status": "TARGET MISSING IN CATALOG"
+    },
+    "ngc2516": {
+        "simbad_official_name": "NGC  2516",
+        "simbad_ra": 119.52708333333337,
+        "simbad_dec": -60.8,
+        "lookup_status": "SUCCESS"
+    },
+    "hd36402": {
+        "simbad_official_name": "HD  36402",
+        "simbad_ra": 81.5165157887,
+        "simbad_dec": -67.49919107336,
+        "lookup_status": "SUCCESS"
+    }
+}
